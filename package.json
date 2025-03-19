@@ -49,6 +49,7 @@
 	"dependencies": {
 		"@material/shape": "^14.0.0",
 		"@sveltejs/adapter-static": "^1.0.0",
+		"firebase-functions": "^6.3.2",
 		"svelte-french-toast": "^1.0.3"
 	}
 }

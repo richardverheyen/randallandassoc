@@ -29,7 +29,7 @@
 </section>
 <section id="footers-foot">
   <div class="gutters">
-    <p>Copyright © Randall & Associates Pty Ltd, 2022. All rights reserved.</p>
+    <p>Copyright © Randall & Associates Pty Ltd, 2025. All rights reserved.</p>
     <ul>
       <a href="/">Home</a>
       <a href="/contact">Contact us</a>

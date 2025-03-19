@@ -1,19 +1,28 @@
-const functions = require("firebase-functions");
+const { onRequest } = require("firebase-functions/v2/https");
+const { setGlobalOptions } = require("firebase-functions/v2");
 const admin = require("firebase-admin");
 const nodemailer = require("nodemailer");
-admin.initializeApp();
-
+const cors = require("cors");
 const { google } = require("googleapis");
 
-const cors = require('cors')({origin:true});
+// Initialize admin app
+admin.initializeApp();
 
-// code example here: https://edigleyssonsilva.medium.com/cloud-functions-for-firebase-sending-e-mail-1f2631d1022e
+// Optional: Set global options for all functions
+setGlobalOptions({
+  region: "us-central1",
+  memory: "512MB",
+});
 
 async function getTransporter() {
-  const oAuth2Client = new google.auth.OAuth2(process.env.CLIENT_ID, process.env.CLIENT_SECRET, process.env.REDIRECT_URI)
-  oAuth2Client.setCredentials({refresh_token: process.env.REFRESH_TOKEN});
+  const oAuth2Client = new google.auth.OAuth2(
+    process.env.CLIENT_ID,
+    process.env.CLIENT_SECRET,
+    process.env.REDIRECT_URI
+  );
+  oAuth2Client.setCredentials({ refresh_token: process.env.REFRESH_TOKEN });
   const accessToken = await oAuth2Client.getAccessToken();
-  
+
   let transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
@@ -22,35 +31,74 @@ async function getTransporter() {
       clientId: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
       refreshToken: process.env.REFRESH_TOKEN,
-      accessToken: accessToken
+      accessToken: accessToken,
     },
   });
   return transporter;
 }
 
-exports.contactUsFormFinal = functions
-  .region("australia-southeast1")
-  .https
-  .onRequest((req, res) => {
-    cors(req, res, async () => {
-      const transporter = await getTransporter();
+exports.contactUsFormFinal = onRequest(
+  {
+    cors: true, // Enable CORS
+    memory: "512MB", // Optional: specify memory for this specific function
+  },
+  async (req, res) => {
+    try {
+      // Check if it's a POST request
+      // if (req.method !== "POST") {
+      //   return res.status(405).send("Method Not Allowed");
+      // }
+
       const { name, email, areaOfEnquiry, message } = req.body;
 
+      // Validate input
+      if (!name || !email || !message) {
+        return res.status(400).send("Missing required fields");
+      }
+
+      const transporter = await getTransporter();
+
       const mailOptions = {
-        from: `🟩 Webform Response <richard.verheyen@gmail.com>`, // Something like: Jane Doe <janedoe@gmail.com>
+        from: `🟩 Webform Response <richard.verheyen@gmail.com>`,
         to: "mail@randallandassoc.com",
-        subject: `🟩 Contact form: ${areaOfEnquiry}` || "No subject stated", // email subject
+        subject: `🟩 Contact form: ${areaOfEnquiry || "No subject stated"}`,
         html: `
-                <p>Name: ${name}</p>
-                <p>Email: ${email}</p>
-                <p>Message:</p>
-                <p>${message}</p>
-            `,
+        <p>Name: ${name}</p>
+        <p>Email: ${email}</p>
+        <p>Message:</p>
+        <p>${message}</p>
+      `,
       };
 
-      // returning result
+      // Send email
       let info = await transporter.sendMail(mailOptions);
 
-      return res.status(200).send({ info });
-    });
-  });
+      const mailOptions2 = {
+        from: `🟩 Webform Response <richard.verheyen@gmail.com>`,
+        to: "richard.verheyen@gmail.com",
+        subject: `🟩 Contact form: ${areaOfEnquiry || "No subject stated"}`,
+        html: `
+        <p>Name: ${name}</p>
+        <p>Email: ${email}</p>
+        <p>Message:</p>
+        <p>${message}</p>
+      `,
+      };
+
+      // Send email
+      await transporter.sendMail(mailOptions2);
+
+      // Send successful response
+      return res.status(200).send({
+        message: "Email sent successfully",
+        info,
+      });
+    } catch (error) {
+      console.error("Error in contactUsFormFinal:", error);
+      return res.status(500).send({
+        message: "Internal server error",
+        error: error.toString(),
+      });
+    }
+  }
+);

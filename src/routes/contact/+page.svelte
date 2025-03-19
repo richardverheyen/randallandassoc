@@ -29,19 +29,16 @@
     console.log("foo");
     loading = true;
 
-    fetch(
-      "https://australia-southeast1-randallandassoc.cloudfunctions.net/contactUsFormFinal",
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name,
-          email,
-          areaOfEnquiry,
-          message,
-        }),
-      }
-    )
+    fetch("https://contactusformfinal-qxl6uzfeaq-uc.a.run.app", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name,
+        email,
+        areaOfEnquiry,
+        message,
+      }),
+    })
       .then(() => {
         toast.success("Message Sent, we'll be in touch shortly", {
           duration: 4000,

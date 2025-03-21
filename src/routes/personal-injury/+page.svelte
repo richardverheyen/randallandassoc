@@ -29,7 +29,7 @@
       employment?
     </p>
     <h2 class="mdc-typography--headline2">
-      Randall &amp; Associates assist injured people with claims for:
+      Randall, Young and Muggleton assist injured people with claims for:
     </h2>
 
     <ul>
@@ -43,7 +43,9 @@
       If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      <a href="mailto:Jrandall@randallandassoc.com"
+        >Jrandall@randallandassoc.com</a
+      >
     </p>
   </div>
 </section>

@@ -547,25 +547,27 @@ const Toaster = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 const Toaster$1 = Toaster;
 const Footer_svelte_svelte_type_style_lang = "";
 const css$2 = {
-  code: '.footer-main.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{background-color:#484c5a}@media(max-width: 550px){.footer-main.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{padding-bottom:2em}}.footer-list.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{display:flex;justify-content:space-around;padding-left:0;list-style-type:none;color:white}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{flex:1}@media(min-width: 551px){.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{min-height:216px}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:not(:first-child):not(:nth-child(3)):not(:last-child){margin-left:2.4rem}}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6>img.svelte-1bzupy6.svelte-1bzupy6{height:180px;margin:15px 0}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6>h6.svelte-1bzupy6.svelte-1bzupy6{margin-top:35px;margin-bottom:10px}.footer-list.svelte-1bzupy6>li a.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{display:block;font-size:15px;font-family:"Roboto";margin:6px 0;color:white;text-decoration:none}.footer-list.svelte-1bzupy6>li a.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:hover{text-decoration:underline}@media(max-width: 1060px) and (min-width: 551px){.footer-list.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{display:grid;grid-template-columns:repeat(2, 1fr);gap:1em;grid-auto-rows:minmax(100px, auto)}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:nth-child(1){grid-column:1/2;grid-row:1/2}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:nth-child(2){grid-column:1/2;grid-row:2/3}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:nth-child(3){grid-column:2/3;grid-row:1/2;margin-left:0}.footer-list.svelte-1bzupy6>li.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6:nth-child(4){grid-column:2/3;grid-row:2/3}}@media(max-width: 550px){.footer-list.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{flex-direction:column;max-width:400px;margin:auto}.footer-list.svelte-1bzupy6 li.svelte-1bzupy6>img.svelte-1bzupy6.svelte-1bzupy6{height:auto;width:100%}}#footers-foot.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{height:60px;background-color:#282d3d}#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{display:flex;align-items:center;justify-content:space-between;color:white}@media(max-width: 724px){#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6.svelte-1bzupy6.svelte-1bzupy6{justify-content:center}}#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>p.svelte-1bzupy6.svelte-1bzupy6{font-size:15px}@media(max-width: 724px){#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>p.svelte-1bzupy6.svelte-1bzupy6{text-align:center;font-size:12px}}@media(max-width: 724px){#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>ul.svelte-1bzupy6.svelte-1bzupy6{padding:0}}#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>ul.svelte-1bzupy6>a.svelte-1bzupy6{padding:15px 15px;font-size:15px;color:white;text-decoration:none;white-space:nowrap}@media(max-width: 724px){#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>ul.svelte-1bzupy6>a.svelte-1bzupy6{display:none}}#footers-foot.svelte-1bzupy6>div.svelte-1bzupy6>ul.svelte-1bzupy6>a.svelte-1bzupy6:hover{text-decoration:underline}',
+  code: '.footer-main.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{background-color:#484c5a}@media(max-width: 550px){.footer-main.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{padding-bottom:2em}}.footer-list.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{display:flex;justify-content:space-around;padding-left:0;list-style-type:none;color:white}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{flex:1}@media(min-width: 551px){.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{min-height:216px}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:not(:first-child):not(:nth-child(3)):not(:last-child){margin-left:2.4rem}}.footer-list.svelte-1de8a33>li.svelte-1de8a33>img.svelte-1de8a33.svelte-1de8a33{height:150px;margin:15px 0}.footer-list.svelte-1de8a33>li.svelte-1de8a33>h6.svelte-1de8a33.svelte-1de8a33{margin-top:35px;margin-bottom:10px}.footer-list.svelte-1de8a33>li a.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{display:block;font-size:15px;font-family:"Roboto";margin:6px 0;color:white;text-decoration:none}.footer-list.svelte-1de8a33>li a.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:hover{text-decoration:underline}@media(max-width: 1060px) and (min-width: 551px){.footer-list.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{display:grid;grid-template-columns:repeat(2, 1fr);gap:1em;grid-auto-rows:minmax(100px, auto)}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:nth-child(1){grid-column:1/2;grid-row:1/2}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:nth-child(2){grid-column:1/2;grid-row:2/3}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:nth-child(3){grid-column:2/3;grid-row:1/2;margin-left:0}.footer-list.svelte-1de8a33>li.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33:nth-child(4){grid-column:2/3;grid-row:2/3}}@media(max-width: 550px){.footer-list.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{flex-direction:column;max-width:400px;margin:auto}.footer-list.svelte-1de8a33 li.svelte-1de8a33>img.svelte-1de8a33.svelte-1de8a33{height:auto;width:100%}}#footers-foot.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{height:60px;background-color:#282d3d}#footers-foot.svelte-1de8a33>div.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{display:flex;align-items:center;justify-content:space-between;color:white}@media(max-width: 724px){#footers-foot.svelte-1de8a33>div.svelte-1de8a33.svelte-1de8a33.svelte-1de8a33{justify-content:center}}#footers-foot.svelte-1de8a33>div.svelte-1de8a33>p.svelte-1de8a33.svelte-1de8a33{font-size:15px}@media(max-width: 724px){#footers-foot.svelte-1de8a33>div.svelte-1de8a33>p.svelte-1de8a33.svelte-1de8a33{text-align:center;font-size:12px}}@media(max-width: 724px){#footers-foot.svelte-1de8a33>div.svelte-1de8a33>ul.svelte-1de8a33.svelte-1de8a33{padding:0}}#footers-foot.svelte-1de8a33>div.svelte-1de8a33>ul.svelte-1de8a33>a.svelte-1de8a33{padding:15px 15px;font-size:15px;color:white;text-decoration:none;white-space:nowrap}@media(max-width: 724px){#footers-foot.svelte-1de8a33>div.svelte-1de8a33>ul.svelte-1de8a33>a.svelte-1de8a33{display:none}}#footers-foot.svelte-1de8a33>div.svelte-1de8a33>ul.svelte-1de8a33>a.svelte-1de8a33:hover{text-decoration:underline}',
   map: null
 };
 const Footer = create_ssr_component(($$result, $$props, $$bindings, slots) => {
   $$result.css.add(css$2);
-  return `<section class="${"footer-main svelte-1bzupy6"}"><div class="${"gutters"}"><ul class="${"footer-list svelte-1bzupy6"}"><li class="${"svelte-1bzupy6"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}" class="${"svelte-1bzupy6"}"></li>
-      <li class="${"svelte-1bzupy6"}"><h6 class="${"svelte-1bzupy6"}">Contact Information</h6>
-        <a href="${"/contact"}" class="${"svelte-1bzupy6"}">(02) 8378 7698</a>
-        <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-1bzupy6"}">mail@randallandassoc.com</a>
-        <a href="${"/contact"}" class="${"svelte-1bzupy6"}">Video appointments available on request</a></li>
-      <li class="${"svelte-1bzupy6"}"><h6 class="${"svelte-1bzupy6"}">Practice Areas</h6>
-        <a href="${"/property-and-conveyancing"}" class="${"svelte-1bzupy6"}">Property &amp; Conveyancing</a>
-        <a href="${"/personal-injury"}" class="${"svelte-1bzupy6"}">Personal Injury</a>
-        <a href="${"/wills-and-estates"}" class="${"svelte-1bzupy6"}">Wills &amp; Estates</a></li>
-      <li class="${"svelte-1bzupy6"}"><h6 class="${"svelte-1bzupy6"}">Terms &amp; Conditions</h6>
-        <a href="${"/terms-and-conditions"}" class="${"svelte-1bzupy6"}">T &amp; C&#39;s</a></li></ul></div></section>
-<section id="${"footers-foot"}" class="${"svelte-1bzupy6"}"><div class="${"gutters svelte-1bzupy6"}"><p class="${"svelte-1bzupy6"}">Copyright © Randall &amp; Associates Pty Ltd, 2025. All rights reserved.</p>
-    <ul class="${"svelte-1bzupy6"}"><a href="${"/"}" class="${"svelte-1bzupy6"}">Home</a>
-      <a href="${"/contact"}" class="${"svelte-1bzupy6"}">Contact us</a></ul></div>
+  return `<section class="${"footer-main svelte-1de8a33"}"><div class="${"gutters"}"><ul class="${"footer-list svelte-1de8a33"}"><li class="${"svelte-1de8a33"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}" class="${"svelte-1de8a33"}"></li>
+      <li class="${"svelte-1de8a33"}"><h6 class="${"svelte-1de8a33"}">Contact Information</h6>
+        <a href="${"/contact"}" class="${"svelte-1de8a33"}">(02) 8378 7698</a>
+        <a href="${"mailto:Jrandall@randallandassoc.com"}" class="${"svelte-1de8a33"}">Jrandall@randallandassoc.com</a>
+        <a href="${"/contact"}" class="${"svelte-1de8a33"}">Video appointments available on request</a></li>
+      <li class="${"svelte-1de8a33"}"><h6 class="${"svelte-1de8a33"}">Practice Areas</h6>
+        <a href="${"/property-and-conveyancing"}" class="${"svelte-1de8a33"}">Property &amp; Conveyancing</a>
+        <a href="${"/personal-injury"}" class="${"svelte-1de8a33"}">Personal Injury</a>
+        <a href="${"/wills-and-estates"}" class="${"svelte-1de8a33"}">Wills &amp; Estates</a></li>
+      <li class="${"svelte-1de8a33"}"><h6 class="${"svelte-1de8a33"}">Terms &amp; Conditions</h6>
+        <a href="${"/terms-and-conditions"}" class="${"svelte-1de8a33"}">T &amp; C&#39;s</a></li></ul></div></section>
+<section id="${"footers-foot"}" class="${"svelte-1de8a33"}"><div class="${"gutters svelte-1de8a33"}"><p class="${"svelte-1de8a33"}">Copyright © Randall, Young and Muggleton Pty Ltd, 2025. All rights
+      reserved.
+    </p>
+    <ul class="${"svelte-1de8a33"}"><a href="${"/"}" class="${"svelte-1de8a33"}">Home</a>
+      <a href="${"/contact"}" class="${"svelte-1de8a33"}">Contact us</a></ul></div>
 </section>`;
 });
 const Scrim = create_ssr_component(($$result, $$props, $$bindings, slots) => {
@@ -628,7 +630,7 @@ const Scrim = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 });
 const Header_svelte_svelte_type_style_lang = "";
 const css$1 = {
-  code: "header.svelte-1f57uqo.svelte-1f57uqo.svelte-1f57uqo{background:#282e3c}header.svelte-1f57uqo nav.svelte-1f57uqo.svelte-1f57uqo{display:flex;align-items:center;width:100%}header.svelte-1f57uqo nav ul.svelte-1f57uqo.svelte-1f57uqo{position:relative;padding:0;margin:0;height:8em;width:100%;display:flex;align-items:center;justify-content:right;list-style:none;background-size:contain}@media(max-width: 1000px){header.svelte-1f57uqo nav ul.svelte-1f57uqo.svelte-1f57uqo{display:none}}header.svelte-1f57uqo nav ul.svelte-1f57uqo li.svelte-1f57uqo{position:relative;height:100%;margin-left:1em}header.svelte-1f57uqo nav ul.svelte-1f57uqo li[aria-current=page].svelte-1f57uqo{background-color:var(--color-theme-2)}header.svelte-1f57uqo nav #hamburger.svelte-1f57uqo.svelte-1f57uqo{margin-left:auto}@media(min-width: 1001px){header.svelte-1f57uqo nav #hamburger.svelte-1f57uqo.svelte-1f57uqo{display:none}}header.svelte-1f57uqo nav a.svelte-1f57uqo.svelte-1f57uqo{display:flex;height:100%;align-items:center;padding:0 0.5rem;font-weight:700;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;text-decoration:none;transition:color 0.2s linear;color:white}header.svelte-1f57uqo nav a.logo.svelte-1f57uqo.svelte-1f57uqo{width:240px;height:8em;position:relative;overflow:hidden}@media(max-width: 420px){header.svelte-1f57uqo nav a.logo.svelte-1f57uqo.svelte-1f57uqo{width:180px;height:7em}}header.svelte-1f57uqo nav a.svelte-1f57uqo>img.svelte-1f57uqo{position:absolute;top:46%;left:50%;transform:translate(-50%, -50%);width:auto;height:190px}@media(max-width: 900px){header.svelte-1f57uqo nav a.svelte-1f57uqo>img.svelte-1f57uqo{height:150px}}header.svelte-1f57uqo nav a.svelte-1f57uqo.svelte-1f57uqo:hover{color:var(--color-theme-1);color:gray}ul.mobile-nav.svelte-1f57uqo.svelte-1f57uqo.svelte-1f57uqo{display:flex;flex-direction:column;padding:3em}ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo.svelte-1f57uqo{list-style:none}ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo,ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo:link,ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo:visited{color:white;text-decoration:none}ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo:hover,ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo:link:hover,ul.mobile-nav.svelte-1f57uqo li.svelte-1f57uqo h2 a.svelte-1f57uqo:visited:hover{text-decoration:underline}ul.mobile-nav.svelte-1f57uqo li[aria-current=page].svelte-1f57uqo h2 a.svelte-1f57uqo{text-decoration:underline}",
+  code: "header.svelte-18zh3cq.svelte-18zh3cq.svelte-18zh3cq{background:#222838}header.svelte-18zh3cq nav.svelte-18zh3cq.svelte-18zh3cq{display:flex;align-items:center;width:100%}header.svelte-18zh3cq nav ul.svelte-18zh3cq.svelte-18zh3cq{position:relative;padding:0;margin:0;height:8em;width:100%;display:flex;align-items:center;justify-content:right;list-style:none;background-size:contain}@media(max-width: 1000px){header.svelte-18zh3cq nav ul.svelte-18zh3cq.svelte-18zh3cq{display:none}}header.svelte-18zh3cq nav ul.svelte-18zh3cq li.svelte-18zh3cq{position:relative;height:100%;margin-left:1em}header.svelte-18zh3cq nav ul.svelte-18zh3cq li[aria-current=page].svelte-18zh3cq{background-color:var(--color-theme-2)}header.svelte-18zh3cq nav #hamburger.svelte-18zh3cq.svelte-18zh3cq{margin-left:auto}@media(min-width: 1001px){header.svelte-18zh3cq nav #hamburger.svelte-18zh3cq.svelte-18zh3cq{display:none}}header.svelte-18zh3cq nav a.svelte-18zh3cq.svelte-18zh3cq{display:flex;height:100%;align-items:center;padding:0 0.5rem;font-weight:700;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;text-decoration:none;transition:color 0.2s linear;color:white}header.svelte-18zh3cq nav a.logo.svelte-18zh3cq.svelte-18zh3cq{width:380px;height:auto}@media(max-width: 420px){header.svelte-18zh3cq nav a.logo.svelte-18zh3cq.svelte-18zh3cq{width:180px;height:auto}}header.svelte-18zh3cq nav a.logo.svelte-18zh3cq>img.svelte-18zh3cq{width:100%}header.svelte-18zh3cq nav a.svelte-18zh3cq.svelte-18zh3cq:hover{color:var(--color-theme-1);color:gray}ul.mobile-nav.svelte-18zh3cq.svelte-18zh3cq.svelte-18zh3cq{display:flex;flex-direction:column;padding:3em}ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq.svelte-18zh3cq{list-style:none}ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq,ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq:link,ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq:visited{color:white;text-decoration:none}ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq:hover,ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq:link:hover,ul.mobile-nav.svelte-18zh3cq li.svelte-18zh3cq h2 a.svelte-18zh3cq:visited:hover{text-decoration:underline}ul.mobile-nav.svelte-18zh3cq li[aria-current=page].svelte-18zh3cq h2 a.svelte-18zh3cq{text-decoration:underline}",
   map: null
 };
 const Header = create_ssr_component(($$result, $$props, $$bindings, slots) => {
@@ -641,25 +643,25 @@ const Header = create_ssr_component(($$result, $$props, $$bindings, slots) => {
   do {
     $$settled = true;
     $$rendered = `${validate_component(Scrim, "Scrim").$$render($$result, { fixed: false }, {}, {})}
-<header class="${"svelte-1f57uqo"}"><nav class="${"gutters svelte-1f57uqo"}"><a href="${"/"}" class="${"logo svelte-1f57uqo"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}" class="${"svelte-1f57uqo"}"></a>
+<header class="${"svelte-18zh3cq"}"><nav class="${"gutters svelte-18zh3cq"}"><a href="${"/"}" class="${"logo svelte-18zh3cq"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}" class="${"svelte-18zh3cq"}"></a>
 
-    <ul class="${"svelte-1f57uqo"}"><li${add_attribute(
+    <ul class="${"svelte-18zh3cq"}"><li${add_attribute(
       "aria-current",
       $page.url.pathname === "/property-and-conveyancing" ? "page" : void 0,
       0
-    )} class="${"svelte-1f57uqo"}"><a href="${"/property-and-conveyancing"}" class="${"svelte-1f57uqo"}">Property &amp; Conveyancing</a></li>
+    )} class="${"svelte-18zh3cq"}"><a href="${"/property-and-conveyancing"}" class="${"svelte-18zh3cq"}">Property &amp; Conveyancing</a></li>
       <li${add_attribute(
       "aria-current",
       $page.url.pathname === "/personal-injury" ? "page" : void 0,
       0
-    )} class="${"svelte-1f57uqo"}"><a href="${"/personal-injury"}" class="${"svelte-1f57uqo"}">Personal Injury</a></li>
+    )} class="${"svelte-18zh3cq"}"><a href="${"/personal-injury"}" class="${"svelte-18zh3cq"}">Personal Injury</a></li>
       <li${add_attribute(
       "aria-current",
       $page.url.pathname === "/wills-and-estates" ? "page" : void 0,
       0
-    )} class="${"svelte-1f57uqo"}"><a href="${"/wills-and-estates"}" class="${"svelte-1f57uqo"}">Wills &amp; Estates</a></li>
-      <li${add_attribute("aria-current", $page.url.pathname === "/contact" ? "page" : void 0, 0)} class="${"svelte-1f57uqo"}"><a href="${"/contact"}" class="${"svelte-1f57uqo"}">Contact</a></li></ul>
-    <div id="${"hamburger"}" class="${"svelte-1f57uqo"}">${validate_component(IconButton, "IconButton").$$render($$result, { ripple: false }, {}, {
+    )} class="${"svelte-18zh3cq"}"><a href="${"/wills-and-estates"}" class="${"svelte-18zh3cq"}">Wills &amp; Estates</a></li>
+      <li${add_attribute("aria-current", $page.url.pathname === "/contact" ? "page" : void 0, 0)} class="${"svelte-18zh3cq"}"><a href="${"/contact"}" class="${"svelte-18zh3cq"}">Contact</a></li></ul>
+    <div id="${"hamburger"}" class="${"svelte-18zh3cq"}">${validate_component(IconButton, "IconButton").$$render($$result, { ripple: false }, {}, {
       default: () => {
         return `${validate_component(CommonIcon, "Icon").$$render(
           $$result,
@@ -701,28 +703,28 @@ ${validate_component(Drawer, "Drawer").$$render(
             {},
             {
               default: () => {
-                return `<ul class="${"mobile-nav svelte-1f57uqo"}">
-      <li${add_attribute("aria-current", $page.url.pathname === "/" ? "page" : void 0, 0)} class="${"svelte-1f57uqo"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/"}" class="${"svelte-1f57uqo"}">Home</a></h2></li>
+                return `<ul class="${"mobile-nav svelte-18zh3cq"}">
+      <li${add_attribute("aria-current", $page.url.pathname === "/" ? "page" : void 0, 0)} class="${"svelte-18zh3cq"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/"}" class="${"svelte-18zh3cq"}">Home</a></h2></li>
       
       <li${add_attribute(
                   "aria-current",
                   $page.url.pathname === "/property-and-conveyancing" ? "page" : void 0,
                   0
-                )} class="${"svelte-1f57uqo"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/property-and-conveyancing"}" class="${"svelte-1f57uqo"}">Property &amp; Conveyancing</a></h2></li>
+                )} class="${"svelte-18zh3cq"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/property-and-conveyancing"}" class="${"svelte-18zh3cq"}">Property &amp; Conveyancing</a></h2></li>
       
       <li${add_attribute(
                   "aria-current",
                   $page.url.pathname === "/personal-injury" ? "page" : void 0,
                   0
-                )} class="${"svelte-1f57uqo"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/personal-injury"}" class="${"svelte-1f57uqo"}">Personal Injury</a></h2></li>
+                )} class="${"svelte-18zh3cq"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/personal-injury"}" class="${"svelte-18zh3cq"}">Personal Injury</a></h2></li>
       
       <li${add_attribute(
                   "aria-current",
                   $page.url.pathname === "/wills-and-estates" ? "page" : void 0,
                   0
-                )} class="${"svelte-1f57uqo"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/wills-and-estates"}" class="${"svelte-1f57uqo"}">Wills &amp; Estates</a></h2></li>
+                )} class="${"svelte-18zh3cq"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/wills-and-estates"}" class="${"svelte-18zh3cq"}">Wills &amp; Estates</a></h2></li>
       
-      <li${add_attribute("aria-current", $page.url.pathname === "/contact" ? "page" : void 0, 0)} class="${"svelte-1f57uqo"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/contact"}" class="${"svelte-1f57uqo"}">Contact</a></h2></li></ul>
+      <li${add_attribute("aria-current", $page.url.pathname === "/contact" ? "page" : void 0, 0)} class="${"svelte-18zh3cq"}"><h2 class="${"mdc-typography--heading2"}"><a href="${"/contact"}" class="${"svelte-18zh3cq"}">Contact</a></h2></li></ul>
 
     <a href="${"/"}" class="${"logo"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}"></a>`;
               }

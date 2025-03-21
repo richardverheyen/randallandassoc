@@ -1,5 +1,5 @@
 <script>
-  import logo from "$lib/logo.svg";
+  import logo from "$lib/images/new-logo.png";
 </script>
 
 <section class="footer-main">
@@ -11,7 +11,9 @@
       <li>
         <h6>Contact Information</h6>
         <a href="/contact">(02) 8378 7698</a>
-        <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+        <a href="mailto:Jrandall@randallandassoc.com"
+          >Jrandall@randallandassoc.com</a
+        >
         <a href="/contact">Video appointments available on request</a>
       </li>
       <li>
@@ -29,7 +31,10 @@
 </section>
 <section id="footers-foot">
   <div class="gutters">
-    <p>Copyright © Randall & Associates Pty Ltd, 2025. All rights reserved.</p>
+    <p>
+      Copyright © Randall, Young and Muggleton Pty Ltd, 2025. All rights
+      reserved.
+    </p>
     <ul>
       <a href="/">Home</a>
       <a href="/contact">Contact us</a>
@@ -63,7 +68,7 @@
       }
 
       > img {
-        height: 180px;
+        height: 150px;
         margin: 15px 0;
       }
 

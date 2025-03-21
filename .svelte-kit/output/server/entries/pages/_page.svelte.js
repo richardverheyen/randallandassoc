@@ -499,32 +499,32 @@ const banner1 = "/_app/immutable/assets/home-banner1-acf3bc19.webp";
 const bannerFull = "/_app/immutable/assets/home-banner-full-313f1baa.jpg";
 const _page_svelte_svelte_type_style_lang = "";
 const css = {
-  code: ".logo.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{position:absolute;width:400px;max-width:calc(100vw - 2em);height:180px;max-height:calc((100vw - 2em) / 2.5);overflow:hidden}.logo.svelte-1kodxm6>img.svelte-1kodxm6.svelte-1kodxm6{position:absolute;left:50%;top:45%;transform:translate(-50%, -50%);width:125%}.about.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{display:flex;justify-content:center;padding:2em 0}@media(max-width: 1000px){.about.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{flex-direction:column;text-align:center;align-items:center}}.about.svelte-1kodxm6>div.svelte-1kodxm6.svelte-1kodxm6{display:flex;align-items:center;max-width:500px;padding:0 2em}.services.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2em 0}.services.svelte-1kodxm6 ul.svelte-1kodxm6.svelte-1kodxm6{padding:0;text-align:center}.services.svelte-1kodxm6 ul.svelte-1kodxm6>li.svelte-1kodxm6{list-style:none;margin:50px 50px}@media(max-width: 1170px){.services.svelte-1kodxm6 ul.svelte-1kodxm6>li.svelte-1kodxm6{margin:25px 25px}}@media(max-width: 1025px){.services.svelte-1kodxm6 ul.svelte-1kodxm6>li.svelte-1kodxm6{margin:10px 10px}}.card-container.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{display:flex}@media(max-width: 925px){.card-container.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{flex-direction:column}}.card-container.svelte-1kodxm6>li.svelte-1kodxm6.svelte-1kodxm6{margin:10px 10px;min-width:290px}.card-container.svelte-1kodxm6>li a.svelte-1kodxm6.svelte-1kodxm6{text-decoration:none;color:black}.card-container.svelte-1kodxm6>li a.svelte-1kodxm6.svelte-1kodxm6:hover{text-decoration:underline}.card-container.svelte-1kodxm6>li .card-media-16x9 .icon.svelte-1kodxm6.svelte-1kodxm6{position:absolute;top:50%;left:50%;transform:translate(-50%, -50%);font-size:80px;color:rgba(255, 255, 255, 0.6)}#contact-us.svelte-1kodxm6.svelte-1kodxm6.svelte-1kodxm6{background-image:url({banner2})}#contact-us.svelte-1kodxm6>div.svelte-1kodxm6.svelte-1kodxm6{display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.5em 0}@media(max-width: 920px){#contact-us.svelte-1kodxm6>div.svelte-1kodxm6.svelte-1kodxm6{background-color:#e8d6b3;padding:45px 45px}}#contact-us.svelte-1kodxm6>div.svelte-1kodxm6 p.svelte-1kodxm6{padding:0;margin-top:0}",
+  code: ".logo.svelte-53igr2.svelte-53igr2.svelte-53igr2{position:absolute;width:400px;max-width:calc(100vw - 2em);height:180px;max-height:calc((100vw - 2em) / 2.5);overflow:hidden}.logo.svelte-53igr2>img.svelte-53igr2.svelte-53igr2{width:100%}.about.svelte-53igr2.svelte-53igr2.svelte-53igr2{display:flex;justify-content:center;padding:2em 0}@media(max-width: 1000px){.about.svelte-53igr2.svelte-53igr2.svelte-53igr2{flex-direction:column;text-align:center;align-items:center}}.about.svelte-53igr2>div.svelte-53igr2.svelte-53igr2{display:flex;align-items:center;max-width:500px;padding:0 2em}.services.svelte-53igr2.svelte-53igr2.svelte-53igr2{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2em 0}.services.svelte-53igr2 ul.svelte-53igr2.svelte-53igr2{padding:0;text-align:center}.services.svelte-53igr2 ul.svelte-53igr2>li.svelte-53igr2{list-style:none;margin:50px 50px}@media(max-width: 1170px){.services.svelte-53igr2 ul.svelte-53igr2>li.svelte-53igr2{margin:25px 25px}}@media(max-width: 1025px){.services.svelte-53igr2 ul.svelte-53igr2>li.svelte-53igr2{margin:10px 10px}}.card-container.svelte-53igr2.svelte-53igr2.svelte-53igr2{display:flex}@media(max-width: 925px){.card-container.svelte-53igr2.svelte-53igr2.svelte-53igr2{flex-direction:column}}.card-container.svelte-53igr2>li.svelte-53igr2.svelte-53igr2{margin:10px 10px;min-width:290px}.card-container.svelte-53igr2>li a.svelte-53igr2.svelte-53igr2{text-decoration:none;color:black}.card-container.svelte-53igr2>li a.svelte-53igr2.svelte-53igr2:hover{text-decoration:underline}.card-container.svelte-53igr2>li .card-media-16x9 .icon.svelte-53igr2.svelte-53igr2{position:absolute;top:50%;left:50%;transform:translate(-50%, -50%);font-size:80px;color:rgba(255, 255, 255, 0.6)}#contact-us.svelte-53igr2.svelte-53igr2.svelte-53igr2{background-image:url({banner2})}#contact-us.svelte-53igr2>div.svelte-53igr2.svelte-53igr2{display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.5em 0}@media(max-width: 920px){#contact-us.svelte-53igr2>div.svelte-53igr2.svelte-53igr2{background-color:#e8d6b3;padding:45px 45px}}#contact-us.svelte-53igr2>div.svelte-53igr2 p.svelte-53igr2{padding:0;margin-top:0}",
   map: null
 };
 const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
   let vars = `background-image: url(${banner2});`;
   $$result.css.add(css);
-  return `${$$result.head += `<!-- HEAD_svelte-1woy9cy_START -->${$$result.title = `<title>Randall and Associates</title>`, ""}<meta name="${"Randall and Associates"}" content="${"Joshua Randall is the Director/Principal Lawyer of Randall & Associates, a law firm providing legal services focusing in Property & Conveyancing, Personal Injury, and Wills & Estate matters."}"><!-- HEAD_svelte-1woy9cy_END -->`, ""}
+  return `${$$result.head += `<!-- HEAD_svelte-dsscuw_START -->${$$result.title = `<title>Randall, Young and Muggleton</title>`, ""}<meta name="${"Randall, Young and Muggleton"}" content="${"Joshua Randall is the Director/Principal Lawyer of Randall, Young and Muggleton, a law firm providing legal services focusing in Property & Conveyancing, Personal Injury, and Wills & Estate matters."}"><!-- HEAD_svelte-dsscuw_END -->`, ""}
 
 <section><div class="${"hero"}"><picture><source type="${"image/webp"}"${add_attribute("srcset", banner1, 0)} media="${"(max-width: 1200px)"}">
       <source type="${"image/webp"}"${add_attribute("srcset", banner2, 0)} media="${"(min-resolution: 50dpi)"}">
       <source type="${"image/webp"}"${add_attribute("srcset", banner1, 0)}>
 
       <img${add_attribute("src", bannerFull, 0)} alt="${"A city scape"}"></picture>
-    <div class="${"logo svelte-1kodxm6"}"><img${add_attribute("src", logo, 0)} alt="${"Randall and Associates"}" class="${"svelte-1kodxm6"}"></div></div></section>
+    <div class="${"logo svelte-53igr2"}"><img${add_attribute("src", logo, 0)} alt="${"Randall, Young and Muggleton"}" class="${"svelte-53igr2"}"></div></div></section>
 
-<section><div class="${"gutters about svelte-1kodxm6"}"><div class="${"left svelte-1kodxm6"}"><h2 class="${"mdc-typography--heading2"}">Sydney Lawyers &amp; Conveyancers<br> you can count on.
+<section><div class="${"gutters about svelte-53igr2"}"><div class="${"left svelte-53igr2"}"><h2 class="${"mdc-typography--heading2"}">Sydney Lawyers &amp; Conveyancers<br> you can count on.
       </h2></div>
-    <div class="${"right svelte-1kodxm6"}"><p class="${"about mdc-typography--body1 svelte-1kodxm6"}">For over twenty years Joshua Randall has represented and supported the
-        legal interests of a diverse range of individuals and companies
-        throughout New South Wales. Putting YOU first is crucial as we develop
-        realistic and sustainable legal solutions that work when you need it
-        most.
+    <div class="${"right svelte-53igr2"}"><p class="${"about mdc-typography--body1 svelte-53igr2"}">For 40 years, Randall, Young and Muggleton (formerly Randall and
+        Associates) has represented the legal interests of diverse individuals
+        and companies throughout New South Wales. We prioritize your needs as we
+        develop realistic and sustainable legal solutions that work when you
+        need them most.
       </p></div></div></section>
 
-<section style="${"background: #E8D6B3;"}"><div class="${"gutters services svelte-1kodxm6"}">
-    <ul class="${"card-container svelte-1kodxm6"}"><li class="${"svelte-1kodxm6"}"><a href="${"/property-and-conveyancing"}" style="${"text-decoration: none;"}" class="${"svelte-1kodxm6"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
+<section style="${"background: #E8D6B3;"}"><div class="${"gutters services svelte-53igr2"}">
+    <ul class="${"card-container svelte-53igr2"}"><li class="${"svelte-53igr2"}"><a href="${"/property-and-conveyancing"}" style="${"text-decoration: none;"}" class="${"svelte-53igr2"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
     default: () => {
       return `${validate_component(PrimaryAction, "PrimaryAction").$$render($$result, {}, {}, {
         default: () => {
@@ -538,7 +538,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
             {},
             {
               default: () => {
-                return `<span class="${"material-symbols-outlined icon svelte-1kodxm6"}">real_estate_agent
+                return `<span class="${"material-symbols-outlined icon svelte-53igr2"}">real_estate_agent
                 </span>`;
               }
             }
@@ -552,7 +552,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       })}`;
     }
   })}</a></li>
-      <li class="${"svelte-1kodxm6"}"><a href="${"/personal-injury"}" style="${"text-decoration: none;"}" class="${"svelte-1kodxm6"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
+      <li class="${"svelte-53igr2"}"><a href="${"/personal-injury"}" style="${"text-decoration: none;"}" class="${"svelte-53igr2"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
     default: () => {
       return `${validate_component(PrimaryAction, "PrimaryAction").$$render($$result, {}, {}, {
         default: () => {
@@ -566,7 +566,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
             {},
             {
               default: () => {
-                return `<span class="${"material-symbols-outlined icon svelte-1kodxm6"}">personal_injury
+                return `<span class="${"material-symbols-outlined icon svelte-53igr2"}">personal_injury
                 </span>`;
               }
             }
@@ -580,7 +580,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       })}`;
     }
   })}</a></li>
-      <li class="${"svelte-1kodxm6"}"><a href="${"/wills-and-estates"}" style="${"text-decoration: none;"}" class="${"svelte-1kodxm6"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
+      <li class="${"svelte-53igr2"}"><a href="${"/wills-and-estates"}" style="${"text-decoration: none;"}" class="${"svelte-53igr2"}">${validate_component(Card, "Card").$$render($$result, {}, {}, {
     default: () => {
       return `${validate_component(PrimaryAction, "PrimaryAction").$$render($$result, {}, {}, {
         default: () => {
@@ -594,7 +594,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
             {},
             {
               default: () => {
-                return `<span class="${"material-symbols-outlined icon svelte-1kodxm6"}">history_edu
+                return `<span class="${"material-symbols-outlined icon svelte-53igr2"}">history_edu
                 </span>`;
               }
             }
@@ -611,9 +611,10 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 
 ${validate_component(Testimonials, "Testimonials").$$render($$result, {}, {}, {})}
 
-<section id="${"contact-us"}"${add_attribute("style", vars, 0)} class="${"svelte-1kodxm6"}"><div class="${"gutters svelte-1kodxm6"}"><h2 class="${"mdc-typography--heading2"}">Contact us.<br> Get in touch today for a fast responce within 24hrs.
+<section id="${"contact-us"}"${add_attribute("style", vars, 0)} class="${"svelte-53igr2"}"><div class="${"gutters svelte-53igr2"}"><h2 class="${"mdc-typography--heading2"}">Contact us.<br> Get in touch today for a fast response within 24hrs.
     </h2>
-    <p class="${"about mdc-typography--body1 svelte-1kodxm6"}">Randall and Associates are ready to assit you with your legal matters.<br>
+    <p class="${"about mdc-typography--body1 svelte-53igr2"}">Randall, Young and Muggleton are ready to assist you with your legal
+      matters.<br>
       Contact us for fast, easy and affordable service.
     </p>
     <div>

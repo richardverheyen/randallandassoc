@@ -25,8 +25,8 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 
     <h2 class="${"mdc-typography--headline2 svelte-4d743p"}">Our Services</h2>
     <p class="${"svelte-4d743p"}">Whether you are planning for the future, or need assistance with the
-      administration of a deceased estate, Randall &amp; Associates offer a variety
-      of services to assist you, including:
+      administration of a deceased estate, Randall, Young and Muggleton offer a
+      variety of services to assist you, including:
     </p>
 
     <ul class="${"svelte-4d743p"}"><li class="${"svelte-4d743p"}"><b>Wills and testamentary trusts</b></li>
@@ -45,7 +45,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
     <p class="${"svelte-4d743p"}">If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="${"phone:0283787698"}" class="${"svelte-4d743p"}">(02) 8378 7698</a> or
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-4d743p"}">mail@randallandassoc.com</a></p></div>
+      <a href="${"mailto:Jrandall@randallandassoc.com"}" class="${"svelte-4d743p"}">Jrandall@randallandassoc.com</a></p></div>
 </section>`;
 });
 export {

@@ -1750,7 +1750,7 @@ const ContactFooter = create_ssr_component(($$result, $$props, $$bindings, slots
     <div class="${"svelte-wkpw58"}"><img${add_attribute("src", email, 0)} alt="${"email"}" class="${"svelte-wkpw58"}">
       <h5 class="${"svelte-wkpw58"}">Email</h5>
       <p class="${"svelte-wkpw58"}">Email us to book an appointment</p>
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-wkpw58"}">mail@randallandassoc.com</a></div>
+      <a href="${"mailto:Jrandall@randallandassoc.com"}" class="${"svelte-wkpw58"}">Jrandall@randallandassoc.com</a></div>
     <div class="${"svelte-wkpw58"}"><img${add_attribute("src", location, 0)} alt="${"location"}" class="${"svelte-wkpw58"}">
       <h5 class="${"svelte-wkpw58"}">Visit Us</h5>
       <p class="${"svelte-wkpw58"}">Level 1/5, George St<br> North Strathfield NSW 2137</p>

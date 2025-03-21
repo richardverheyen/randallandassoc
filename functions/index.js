@@ -58,10 +58,12 @@ exports.contactUsFormFinal = onRequest(
 
       const transporter = await getTransporter();
 
-      const mailOptions = {
-        from: `🟩 Webform Response <richard.verheyen@gmail.com>`,
-        to: "mail@randallandassoc.com",
-        subject: `🟩 Contact form: ${areaOfEnquiry || "No subject stated"}`,
+      const mailOptions0 = {
+        from: `RandallAndAssoc.com Contact Form <richard.verheyen@gmail.com>`,
+        to: "richard.verheyen@gmail.com",
+        subject: `RandallAndAssoc.com Contact Form: ${
+          areaOfEnquiry || "No subject stated"
+        }`,
         html: `
         <p>Name: ${name}</p>
         <p>Email: ${email}</p>
@@ -70,13 +72,26 @@ exports.contactUsFormFinal = onRequest(
       `,
       };
 
-      // Send email
-      let info = await transporter.sendMail(mailOptions);
+      const mailOptions1 = {
+        from: `RandallAndAssoc.com Contact Form <richard.verheyen@gmail.com>`,
+        to: "Jrandall@randallandassoc.com",
+        subject: `RandallAndAssoc.com Contact Form: ${
+          areaOfEnquiry || "No subject stated"
+        }`,
+        html: `
+        <p>Name: ${name}</p>
+        <p>Email: ${email}</p>
+        <p>Message:</p>
+        <p>${message}</p>
+      `,
+      };
 
       const mailOptions2 = {
-        from: `🟩 Webform Response <richard.verheyen@gmail.com>`,
-        to: "richard.verheyen@gmail.com",
-        subject: `🟩 Contact form: ${areaOfEnquiry || "No subject stated"}`,
+        from: `RandallAndAssoc.com Contact Form <richard.verheyen@gmail.com>`,
+        to: "jr@rymlegal.com",
+        subject: `RandallAndAssoc.com Contact Form: ${
+          areaOfEnquiry || "No subject stated"
+        }`,
         html: `
         <p>Name: ${name}</p>
         <p>Email: ${email}</p>
@@ -86,7 +101,9 @@ exports.contactUsFormFinal = onRequest(
       };
 
       // Send email
-      await transporter.sendMail(mailOptions2);
+      await transporter.sendMail(mailOptions0);
+      await transporter.sendMail(mailOptions1);
+      let info = await transporter.sendMail(mailOptions2);
 
       // Send successful response
       return res.status(200).send({

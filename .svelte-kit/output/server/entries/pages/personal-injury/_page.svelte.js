@@ -22,7 +22,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       else, during a motor vehicle accident, or during the course of your
       employment?
     </p>
-    <h2 class="${"mdc-typography--headline2 svelte-s5quft"}">Randall &amp; Associates assist injured people with claims for:
+    <h2 class="${"mdc-typography--headline2 svelte-s5quft"}">Randall, Young and Muggleton assist injured people with claims for:
     </h2>
 
     <ul class="${"svelte-s5quft"}"><li class="${"svelte-s5quft"}">Workers Compensation</li>
@@ -33,7 +33,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
     <p class="${"svelte-s5quft"}">If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="${"phone:0283787698"}" class="${"svelte-s5quft"}">(02) 8378 7698</a> or
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-s5quft"}">mail@randallandassoc.com</a></p></div>
+      <a href="${"mailto:Jrandall@randallandassoc.com"}" class="${"svelte-s5quft"}">Jrandall@randallandassoc.com</a></p></div>
 </section>`;
 });
 export {

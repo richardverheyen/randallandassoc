@@ -1,6 +1,7 @@
 <script>
   import { page } from "$app/stores";
-  import logo from "$lib/logo.svg";
+  import logo from "$lib/images/new-logo.png";
+  // import logo from "$lib/logo.svg";
 
   import IconButton from "@smui/icon-button";
   import { Icon } from "@smui/common";
@@ -142,7 +143,7 @@
 
 <style lang="scss">
   header {
-    background: #282e3c;
+    background: #222838;
 
     nav {
       display: flex;
@@ -200,26 +201,14 @@
         color: white;
 
         &.logo {
-          width: 240px;
-          height: 8em;
-          position: relative;
-          overflow: hidden;
+          width: 380px;
+          height: auto;
           @media (max-width: 420px) {
             width: 180px;
-            height: 7em;
+            height: auto;
           }
-        }
-
-        > img {
-          position: absolute;
-          top: 46%;
-          left: 50%;
-          transform: translate(-50%, -50%);
-          width: auto;
-          height: 190px;
-
-          @media (max-width: 900px) {
-            height: 150px;
+          > img {
+            width: 100%;
           }
         }
 

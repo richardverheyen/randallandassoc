@@ -32,8 +32,8 @@
     <h2 class="mdc-typography--headline2">Our Services</h2>
     <p>
       Whether you are planning for the future, or need assistance with the
-      administration of a deceased estate, Randall & Associates offer a variety
-      of services to assist you, including:
+      administration of a deceased estate, Randall, Young and Muggleton offer a
+      variety of services to assist you, including:
     </p>
 
     <ul>
@@ -58,7 +58,9 @@
       If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      <a href="mailto:Jrandall@randallandassoc.com"
+        >Jrandall@randallandassoc.com</a
+      >
     </p>
   </div>
 </section>

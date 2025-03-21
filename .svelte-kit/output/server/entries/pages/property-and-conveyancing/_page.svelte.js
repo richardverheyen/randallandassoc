@@ -18,12 +18,12 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 
   <div class="${"gutters svelte-9oda0h"}"><h2 class="${"mdc-typography--headline2 svelte-9oda0h"}">Buying or selling a property</h2>
     <p class="${"svelte-9oda0h"}">Whether you are you buying or selling property in NSW, or need assistance
-      with a caveat or by-law, Randall &amp; Associates aim to provide a fast,
-      efficient, reliable and friendly service.
+      with a caveat or by-law, Randall, Young and Muggleton aim to provide a
+      fast, efficient, reliable and friendly service.
     </p>
-    <p class="${"svelte-9oda0h"}">At Randall &amp; Associates we understand that the process of buying and
-      selling property is a huge decision, involving a lot of time, money and
-      effort. With such a large investment, it can be very stressful dealing
+    <p class="${"svelte-9oda0h"}">At Randall, Young and Muggleton we understand that the process of buying
+      and selling property is a huge decision, involving a lot of time, money
+      and effort. With such a large investment, it can be very stressful dealing
       with the legalities of your sale or purchase. That&#39;s why we offer a
       conveyancing service that ensures your property conveyance is completed
       quickly and professionally, so that your transaction is as stress free as
@@ -61,7 +61,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
     <p class="${"svelte-9oda0h"}">If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="${"phone:0283787698"}" class="${"svelte-9oda0h"}">(02) 8378 7698</a> or
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-9oda0h"}">mail@randallandassoc.com</a></p></div>
+      <a href="${"mailto:Jrandall@randallandassoc.com"}" class="${"svelte-9oda0h"}">Jrandall@randallandassoc.com</a></p></div>
 </section>`;
 });
 export {

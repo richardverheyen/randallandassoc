@@ -10,28 +10,27 @@
   import banner1 from "$lib/images/home-banner1.webp";
   import bannerFull from "$lib/images/home-banner-full.jpg";
 
-  import logo from "$lib/logo.svg";
+  import logo from "$lib/images/new-logo.png";
   let vars = `background-image: url(${banner2});`;
 
   // import { onMount } from 'svelte';
-	// import toast, { Toaster } from 'svelte-french-toast';
+  // import toast, { Toaster } from 'svelte-french-toast';
 
-	// onMount(() => {
-	// 	toast("We wish you a Merry Christmas and a happy and prosperous New Year. \n\nPlease note this office will be closed from 3:00 p.m. on Friday, 22 December 2023 and will re-open at 9:00 a.m. on Monday, 15 January 2024.", {
-  //     icon: '🎄', 
+  // onMount(() => {
+  // 	toast("We wish you a Merry Christmas and a happy and prosperous New Year. \n\nPlease note this office will be closed from 3:00 p.m. on Friday, 22 December 2023 and will re-open at 9:00 a.m. on Monday, 15 January 2024.", {
+  //     icon: '🎄',
   //     duration: 10000,
   //     position: "top-left",
   //     style: "max-width: 390px"
   //   });
-	// })
-  
+  // })
 </script>
 
 <svelte:head>
-  <title>Randall and Associates</title>
+  <title>Randall, Young and Muggleton</title>
   <meta
-    name="Randall and Associates"
-    content="Joshua Randall is the Director/Principal Lawyer of Randall & Associates, a law firm providing legal services focusing in Property & Conveyancing, Personal Injury, and Wills & Estate matters."
+    name="Randall, Young and Muggleton"
+    content="Joshua Randall is the Director/Principal Lawyer of Randall, Young and Muggleton, a law firm providing legal services focusing in Property & Conveyancing, Personal Injury, and Wills & Estate matters."
   />
 </svelte:head>
 
@@ -49,7 +48,7 @@
       <img src={bannerFull} alt="A city scape" />
     </picture>
     <div class="logo">
-      <img src={logo} alt="Randall and Associates" />
+      <img src={logo} alt="Randall, Young and Muggleton" />
     </div>
   </div>
 </section>
@@ -63,11 +62,11 @@
     </div>
     <div class="right">
       <p class="about mdc-typography--body1">
-        For over twenty years Joshua Randall has represented and supported the
-        legal interests of a diverse range of individuals and companies
-        throughout New South Wales. Putting YOU first is crucial as we develop
-        realistic and sustainable legal solutions that work when you need it
-        most.
+        For 40 years, Randall, Young and Muggleton (formerly Randall and
+        Associates) has represented the legal interests of diverse individuals
+        and companies throughout New South Wales. We prioritize your needs as we
+        develop realistic and sustainable legal solutions that work when you
+        need them most.
       </p>
     </div>
   </div>
@@ -137,11 +136,11 @@
 <section id="contact-us" style={vars}>
   <div class="gutters">
     <h2 class="mdc-typography--heading2">
-      Contact us.<br /> Get in touch today for a fast responce within 24hrs.
+      Contact us.<br /> Get in touch today for a fast response within 24hrs.
     </h2>
     <p class="about mdc-typography--body1">
-      Randall and Associates are ready to assit you with your legal matters.<br
-      />
+      Randall, Young and Muggleton are ready to assist you with your legal
+      matters.<br />
       Contact us for fast, easy and affordable service.
     </p>
     <div>
@@ -175,11 +174,7 @@
     overflow: hidden;
 
     > img {
-      position: absolute;
-      left: 50%;
-      top: 45%;
-      transform: translate(-50%, -50%);
-      width: 125%;
+      width: 100%;
     }
   }
 

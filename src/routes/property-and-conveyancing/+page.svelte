@@ -24,13 +24,13 @@
     <h2 class="mdc-typography--headline2">Buying or selling a property</h2>
     <p>
       Whether you are you buying or selling property in NSW, or need assistance
-      with a caveat or by-law, Randall & Associates aim to provide a fast,
-      efficient, reliable and friendly service.
+      with a caveat or by-law, Randall, Young and Muggleton aim to provide a
+      fast, efficient, reliable and friendly service.
     </p>
     <p>
-      At Randall & Associates we understand that the process of buying and
-      selling property is a huge decision, involving a lot of time, money and
-      effort. With such a large investment, it can be very stressful dealing
+      At Randall, Young and Muggleton we understand that the process of buying
+      and selling property is a huge decision, involving a lot of time, money
+      and effort. With such a large investment, it can be very stressful dealing
       with the legalities of your sale or purchase. That's why we offer a
       conveyancing service that ensures your property conveyance is completed
       quickly and professionally, so that your transaction is as stress free as
@@ -83,7 +83,9 @@
       If you would like us to review the circumstances surrounding your injury
       for a free no obligation check of your potential entitlements, contact us
       on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      <a href="mailto:Jrandall@randallandassoc.com"
+        >Jrandall@randallandassoc.com</a
+      >
     </p>
   </div>
 </section>

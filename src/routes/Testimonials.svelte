@@ -52,20 +52,20 @@
       text: '"Highly recommend Randall and Associates. Josh Randall is an extremely knowledgeable, professional and responsive lawyer. Will continue to use their services."',
     },
     {
-      name: "Sue-Ellen Hemphill",
-      company: "Property Client",
-      avatar: "https://place-hold.it/40x40?text=SH&fontsize=16",
-      avatarFallback: "https://place-hold.it/40x40?text=SH&fontsize=16",
-      rating: ["star", "star", "star", "star", "star"],
-      text: '"Highly recommend Randall & Associates. Josh provided excellent service and communication, ensuring the sale of our property was seamless. Josh is extremely knowledgeable in uncommon conveyancing matters."',
-    },
-    {
       name: "Richard Verheyen",
-      company: "Legal Client",
+      company: "Conveyancing Client",
       avatar: avatar1,
       avatarFallback: avatar1alt,
       rating: ["star", "star", "star", "star", "star"],
-      text: '"Josh was quick to respond and knew his stuff, I\'ll use him again in the future."',
+      text: '"Josh\'s knowledge rare deed titles allowed us to buy a property with no competing offers. He must have saved us thousands."',
+    },
+    {
+      name: "Sue-Ellen Hemphill",
+      company: "Property Client",
+      avatar: avatar2,
+      avatarFallback: avatar2alt,
+      rating: ["star", "star", "star", "star", "star"],
+      text: '"Highly recommend Randall & Associates. Josh provided excellent service and communication, ensuring the sale of our property was seamless. Josh is extremely knowledgeable in uncommon conveyancing matters."',
     },
   ];
 </script>

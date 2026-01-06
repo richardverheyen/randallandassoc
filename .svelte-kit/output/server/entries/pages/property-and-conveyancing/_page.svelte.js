@@ -37,12 +37,12 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       other party, it is essential that you understand the terms of the
       agreement.
     </p>
-    <p class="${"svelte-9oda0h"}">It is also essential that all any additional searches are undertaken in
+    <p class="${"svelte-9oda0h"}">It is essential that additional searches are undertaken in
       order to find any defects, caveats or restrictions, etc that could be
       attached to the property. If any defects, caveats or restrictions, etc are
       found on the property&#39;s title, they have the potential to seriously change
       or restrict your use and enjoyment of the property. We will guide you
-      through the process of either buying selling your property.
+      through the process of either buying or selling your property.
     </p>
     <p class="${"svelte-9oda0h"}">We undertake conveyancing services throughout New South Wales.</p></div></section>
 
@@ -58,10 +58,8 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       <li class="${"svelte-9oda0h"}">Land, Community Title and Strata Subdivision</li>
       <li class="${"svelte-9oda0h"}">Purchase and Sale of Businesses</li></ul>
 
-    <p class="${"svelte-9oda0h"}">If you would like us to review the circumstances surrounding your injury
-      for a free no obligation check of your potential entitlements, contact us
-      on <a href="${"phone:0283787698"}" class="${"svelte-9oda0h"}">(02) 8378 7698</a> or
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-9oda0h"}">mail@randallandassoc.com</a></p></div>
+    <p class="${"svelte-9oda0h"}">Contact us on <a href="${"phone:0283787698"}" class="${"svelte-9oda0h"}">(02) 8378 7698</a> or
+      <a href="${"mailto:Jr@randallandassoc.com"}" class="${"svelte-9oda0h"}">Jr@randallandassoc.com</a></p></div>
 </section>`;
 });
 export {

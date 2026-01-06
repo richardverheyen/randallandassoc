@@ -24,7 +24,7 @@
     <h2 class="mdc-typography--headline2">Injury Law</h2>
     <p>Have you suffered an injury in NSW?</p>
     <p>
-      Was your injury caused because of the actions or negligence of somebody
+      Was your injury caused by the actions or negligence of somebody
       else, during a motor vehicle accident, or during the course of your
       employment?
     </p>
@@ -34,16 +34,14 @@
 
     <ul>
       <li>Workers Compensation</li>
-      <li>Heading loss/industrial deafness</li>
+      <li>Hearing loss/industrial deafness</li>
       <li>Motor Vehicle Injury</li>
       <li>Personal Injury</li>
     </ul>
 
     <p>
-      If you would like us to review the circumstances surrounding your injury
-      for a free no obligation check of your potential entitlements, contact us
-      on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      Contact us on <a href="phone:0283787698">(02) 8378 7698</a> or
+      <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
     </p>
   </div>
 </section>

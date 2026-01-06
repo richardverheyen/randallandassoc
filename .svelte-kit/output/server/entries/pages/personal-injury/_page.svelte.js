@@ -18,7 +18,7 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
 
   <div class="${"gutters svelte-s5quft"}"><h2 class="${"mdc-typography--headline2 svelte-s5quft"}">Injury Law</h2>
     <p class="${"svelte-s5quft"}">Have you suffered an injury in NSW?</p>
-    <p class="${"svelte-s5quft"}">Was your injury caused because of the actions or negligence of somebody
+    <p class="${"svelte-s5quft"}">Was your injury caused by the actions or negligence of somebody
       else, during a motor vehicle accident, or during the course of your
       employment?
     </p>
@@ -26,14 +26,12 @@ const Page = create_ssr_component(($$result, $$props, $$bindings, slots) => {
     </h2>
 
     <ul class="${"svelte-s5quft"}"><li class="${"svelte-s5quft"}">Workers Compensation</li>
-      <li class="${"svelte-s5quft"}">Heading loss/industrial deafness</li>
+      <li class="${"svelte-s5quft"}">Hearing loss/industrial deafness</li>
       <li class="${"svelte-s5quft"}">Motor Vehicle Injury</li>
       <li class="${"svelte-s5quft"}">Personal Injury</li></ul>
 
-    <p class="${"svelte-s5quft"}">If you would like us to review the circumstances surrounding your injury
-      for a free no obligation check of your potential entitlements, contact us
-      on <a href="${"phone:0283787698"}" class="${"svelte-s5quft"}">(02) 8378 7698</a> or
-      <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-s5quft"}">mail@randallandassoc.com</a></p></div>
+    <p class="${"svelte-s5quft"}">Contact us on <a href="${"phone:0283787698"}" class="${"svelte-s5quft"}">(02) 8378 7698</a> or
+      <a href="${"mailto:Jr@randallandassoc.com"}" class="${"svelte-s5quft"}">Jr@randallandassoc.com</a></p></div>
 </section>`;
 });
 export {

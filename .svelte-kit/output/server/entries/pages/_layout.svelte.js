@@ -1,8 +1,7 @@
 import { g as get_store_value, o as onDestroy, c as create_ssr_component, d as add_styles, e as escape, v as validate_component, m as missing_component, f as spread, h as escape_object, j as merge_ssr_styles, k as add_attribute, b as subscribe, l as each, p as compute_rest_props, q as get_current_component } from "../../chunks/index.js";
 import { d as derived, w as writable } from "../../chunks/index2.js";
-import { l as logo, I as IconButton, C as CommonIcon, D as Drawer, a as Content } from "../../chunks/Subtitle.js";
+import { l as logo, f as forwardEventsBuilder, c as classMap, S as SmuiElement, I as IconButton, C as CommonIcon, D as Drawer, a as Content } from "../../chunks/Subtitle.js";
 import { p as page } from "../../chunks/stores.js";
-import { f as forwardEventsBuilder, c as classMap, S as SmuiElement } from "../../chunks/classAdderBuilder.js";
 function writableDerived(origins, derive, reflect, initial) {
   var childDerivedSetter, originValues, blockNextDerive = false;
   var reflectOldValues = "withOld" in reflect;
@@ -555,7 +554,7 @@ const Footer = create_ssr_component(($$result, $$props, $$bindings, slots) => {
   return `<section class="${"footer-main svelte-1bzupy6"}"><div class="${"gutters"}"><ul class="${"footer-list svelte-1bzupy6"}"><li class="${"svelte-1bzupy6"}"><img${add_attribute("src", logo, 0)} alt="${"logo"}" class="${"svelte-1bzupy6"}"></li>
       <li class="${"svelte-1bzupy6"}"><h6 class="${"svelte-1bzupy6"}">Contact Information</h6>
         <a href="${"/contact"}" class="${"svelte-1bzupy6"}">(02) 8378 7698</a>
-        <a href="${"mailto:mail@randallandassoc.com"}" class="${"svelte-1bzupy6"}">mail@randallandassoc.com</a>
+        <a href="${"mailto:Jr@randallandassoc.com"}" class="${"svelte-1bzupy6"}">Jr@randallandassoc.com</a>
         <a href="${"/contact"}" class="${"svelte-1bzupy6"}">Video appointments available on request</a></li>
       <li class="${"svelte-1bzupy6"}"><h6 class="${"svelte-1bzupy6"}">Practice Areas</h6>
         <a href="${"/property-and-conveyancing"}" class="${"svelte-1bzupy6"}">Property &amp; Conveyancing</a>

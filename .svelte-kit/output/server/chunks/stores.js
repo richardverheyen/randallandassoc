@@ -1,4 +1,4 @@
-import { t as getContext } from "./index.js";
+import { y as getContext } from "./index.js";
 const getStores = () => {
   const stores = getContext("__svelte__");
   return {

@@ -11,7 +11,7 @@
       <li>
         <h6>Contact Information</h6>
         <a href="/contact">(02) 8378 7698</a>
-        <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+        <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
         <a href="/contact">Video appointments available on request</a>
       </li>
       <li>

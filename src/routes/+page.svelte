@@ -145,14 +145,6 @@
       Contact us for fast, easy and affordable service.
     </p>
     <div>
-      <!-- <Button
-        on:click={() => goto("/contact")}
-        variant="unelevated"
-        style="height: 44px; min-width: 250px; margin-bottom: 10px;"
-      >
-        <Icon class="material-symbols-rounded">forum</Icon>
-        <Label>Get a Quote</Label>
-      </Button> -->
       <Button
         on:click={() => goto("/contact")}
         variant="unelevated"

@@ -35,17 +35,6 @@ function compute_rest_props(props, keys) {
       rest[k] = props[k];
   return rest;
 }
-function compute_slots(slots) {
-  const result = {};
-  for (const key in slots) {
-    result[key] = true;
-  }
-  return result;
-}
-function set_store_value(store, ret, value) {
-  store.set(value);
-  return ret;
-}
 const is_client = typeof window !== "undefined";
 let now = is_client ? () => window.performance.now() : () => Date.now();
 let raf = is_client ? (cb) => requestAnimationFrame(cb) : noop;
@@ -299,12 +288,10 @@ function add_styles(style_object) {
   return styles ? ` style="${styles}"` : "";
 }
 export {
-  stop_propagation as A,
-  is_void as B,
+  globals as A,
+  escape_attribute_value as B,
   now as C,
   loop as D,
-  set_store_value as E,
-  compute_slots as F,
   safe_not_equal as a,
   subscribe as b,
   create_ssr_component as c,
@@ -324,11 +311,11 @@ export {
   get_current_component as q,
   run_all as r,
   setContext as s,
-  getContext as t,
-  globals as u,
+  listen as t,
+  bubble as u,
   validate_component as v,
-  escape_attribute_value as w,
-  listen as x,
-  bubble as y,
-  prevent_default as z
+  prevent_default as w,
+  stop_propagation as x,
+  getContext as y,
+  is_void as z
 };

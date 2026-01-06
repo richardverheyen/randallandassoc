@@ -23,8 +23,8 @@
   <div class="gutters">
     <h2 class="mdc-typography--headline2">Wills and Estates</h2>
     <p>
-      Talking about death is never easy. Having a propely drafted and legally
-      binding will ensures that after your death, your wishes will be carried
+      Talking about death is never easy. Having a properly drafted and legally
+      binding Will ensures that after your death, your wishes will be carried
       out and your estate (made up of your assets) will be left to the people
       you intend.
     </p>
@@ -37,15 +37,15 @@
     </p>
 
     <ul>
-      <li><b>Wills and testamentary trusts</b></li>
+      <li><b>Wills and Testamentary Trusts</b></li>
       <li>
         <b>Power of Attorney and Guardianship documents</b><br /> Allow your trusted
         friends or family members to assist you with the ongoing management of your
-        affairs in the circumstances that you are no longer able to manage them yourself
+        affairs in circumstances where you are no longer able to manage them yourself
       </li>
       <li>
         <b>Applications for Probate and Letters of Administration</b><br /> Applications
-        of probate which require a will, and letters of administration which do not
+        of Probate which require a Will, and Letters of Administration which do not
         are required for the administration of an estate
       </li>
       <li>
@@ -55,10 +55,8 @@
     </ul>
 
     <p>
-      If you would like us to review the circumstances surrounding your injury
-      for a free no obligation check of your potential entitlements, contact us
-      on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      Contact us on <a href="phone:0283787698">(02) 8378 7698</a> or
+      <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
     </p>
   </div>
 </section>

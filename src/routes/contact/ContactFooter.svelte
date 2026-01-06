@@ -17,7 +17,7 @@
       <img src={email} alt="email" />
       <h5>Email</h5>
       <p>Email us to book an appointment</p>
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
     </div>
     <div>
       <img src={location} alt="location" />

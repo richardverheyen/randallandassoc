@@ -1,64 +1,13 @@
 <script>
-  import Textfield from "@smui/textfield";
-  import CircularProgress from "@smui/circular-progress";
-  import Button from "@smui/button";
-  import toast from "svelte-french-toast";
-  import Select, { Option } from "@smui/select";
-
   import banner2 from "$lib/images/contact-banner2.webp";
   import banner1 from "$lib/images/contact-banner1.webp";
   import bannerFull from "$lib/images/contact-banner.jpg";
-  import ContactFooter from "./ContactFooter.svelte";
 
-  let name = "";
-  let email = "";
-  let areaOfEnquiry = "";
-  let message = "";
+  import phone from "$lib/phone.svg";
+  import email from "$lib/email.svg";
+  import video from "$lib/video.svg";
+  import location from "$lib/location.svg";
 
-  let loading = false;
-  let messageSent = false;
-
-  let options = [
-    "Property & Conveyancing",
-    "Personal Injury",
-    "Wills and Estates",
-    "Other",
-  ];
-
-  async function postContact() {
-    console.log("foo");
-    loading = true;
-
-    fetch("https://contactusformfinal-qxl6uzfeaq-uc.a.run.app", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        name,
-        email,
-        areaOfEnquiry,
-        message,
-      }),
-    })
-      .then(() => {
-        toast.success("Message Sent, we'll be in touch shortly", {
-          duration: 4000,
-          position: "bottom-center",
-        });
-        loading = false;
-        messageSent = true;
-      })
-      .catch(() => {
-        toast.error("That didn't work! Please try emailing us instead", {
-          duration: 4000,
-          position: "bottom-center",
-        });
-        messageSent = true;
-        loading = false;
-      })
-      .finally(() => {
-        loading = false;
-      });
-  }
 </script>
 
 <section id="contact">
@@ -77,82 +26,105 @@
     <h1 class="mdc-typography--headline4">Contact Us</h1>
   </div>
 
-  <div class="gutters">
-    <form on:submit|preventDefault={postContact}>
-      <h4 class="mdc-typography--headline4">Contact Us</h4>
-      <fieldset>
-        <Textfield
-          bind:value={name}
-          label="Your Name"
-          style="width: 100%;"
-          required
-          input$autocomplete="name"
-        />
-      </fieldset>
-      <fieldset>
-        <Textfield
-          bind:value={email}
-          label="Your Email"
-          type="email"
-          style="width: 100%;"
-          required
-          input$autocomplete="email"
-        />
-      </fieldset>
-      <fieldset>
-        <Select
-          bind:value={areaOfEnquiry}
-          label="Area of Enquiry"
-          style="width: 100%;"
-        >
-          {#each options as area}
-            <Option value={area}>{area}</Option>
-          {/each}
-        </Select>
-      </fieldset>
-      <fieldset>
-        <Textfield
-          bind:value={message}
-          label="Your Message"
-          style="width: 100%;"
-          input$rows={4}
-          input$cols={800}
-          input$resizable={false}
-          textarea
-          required
-        />
-      </fieldset>
-
-      <Button
-        type="submit"
-        variant="unelevated"
-        disabled={messageSent || loading}
-        style="height: 44px; min-width: 250px; margin: auto"
-      >
-        {#if loading}
-          <CircularProgress style="height: 24px; width: 24px;" indeterminate />
-        {:else}
-          {messageSent ? "Enquiry Sent" : "Enquire"}
-        {/if}
-      </Button>
-    </form>
+  <div class="gutters icons">
+    <div>
+      <img src={phone} alt="phone" />
+      <h5>Phone</h5>
+      <p>Talk to our experienced lawyers</p>
+      <p>(02) 8378 7698</p>
+    </div>
+    <div>
+      <img src={email} alt="email" />
+      <h5>Email</h5>
+      <p>Email us to book an appointment</p>
+      <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
+    </div>
+    <div>
+      <img src={location} alt="location" />
+      <h5>Visit Us</h5>
+      <p>Suite 209/229 Macquarie st,<br /> Sydney NSW 2000</p>
+      <p>(By appointment only)</p>
+    </div>
+    <div>
+      <img src={video} alt="video" />
+      <h5>Video Consultation</h5>
+      <p>
+        We are pleased to offer video consultations for our clients. Please
+        complete the form above or call us to arrange an online meeting.
+      </p>
+    </div>
   </div>
 </section>
-<ContactFooter />
 
 <style lang="scss">
   #contact {
     background-color: white;
-  }
-  form {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    max-width: 600px;
-    margin: 4em auto;
 
-    > fieldset {
-      margin-bottom: 1rem;
+    ul {
+        padding: 2em;
+        margin: auto;
+
+        max-width: 600px;
+        > li {
+          list-style-type: none;
+          padding-left: 10px;
+          margin-bottom: 2em;
+        }
+      }
+
+    .icons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      padding: 3rem 1rem;
+      max-width: 76rem;
+      margin: 0 auto;
+
+      @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 2rem 1rem;
+      }
+
+      > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+
+        > img {
+          width: 48px;
+          height: 48px;
+          margin-bottom: 1rem;
+          opacity: 0.8;
+        }
+
+        > h5 {
+          margin: 0 0 0.75rem 0;
+          font-size: 1.25rem;
+          font-weight: 600;
+          color: #282e3c;
+        }
+
+        > p {
+          margin: 0.5rem 0;
+          color: #555;
+          line-height: 1.6;
+          font-size: 0.95rem;
+        }
+
+        > a {
+          color: #282e3c;
+          text-decoration: underline;
+          font-weight: 500;
+          transition: color 0.2s ease;
+
+          &:hover {
+            color: #484c5a;
+          }
+        }
+      }
     }
   }
 </style>

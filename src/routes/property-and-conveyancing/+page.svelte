@@ -51,12 +51,12 @@
       agreement.
     </p>
     <p>
-      It is also essential that all any additional searches are undertaken in
+      It is essential that additional searches are undertaken in
       order to find any defects, caveats or restrictions, etc that could be
       attached to the property. If any defects, caveats or restrictions, etc are
       found on the property's title, they have the potential to seriously change
       or restrict your use and enjoyment of the property. We will guide you
-      through the process of either buying selling your property.
+      through the process of either buying or selling your property.
     </p>
     <p>We undertake conveyancing services throughout New South Wales.</p>
   </div>
@@ -80,10 +80,8 @@
     </ul>
 
     <p>
-      If you would like us to review the circumstances surrounding your injury
-      for a free no obligation check of your potential entitlements, contact us
-      on <a href="phone:0283787698">(02) 8378 7698</a> or
-      <a href="mailto:mail@randallandassoc.com">mail@randallandassoc.com</a>
+      Contact us on <a href="phone:0283787698">(02) 8378 7698</a> or
+      <a href="mailto:Jr@randallandassoc.com">Jr@randallandassoc.com</a>
     </p>
   </div>
 </section>
